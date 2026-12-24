@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI Infra"
+  short_description: "从 CUDA 内核到训练与推理系统，用性能模型和实验定位瓶颈"
+  default_prompt: "请用 $ai-infra 用一个向量加法例子教我算 Roofline，再过渡到 GEMM。"

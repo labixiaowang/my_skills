@@ -1,0 +1,4 @@
+interface:
+  display_name: "EDA"
+  short_description: "沿着网表、约束、版图和报告学习数字与模拟设计验证流程"
+  default_prompt: "请用 $eda 给我一条简化的 STA 报告，教我手算 slack 并定位瓶颈。"

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Analog IC"
+  short_description: "从器件物理和手算出发，学习偏置、小信号、反馈与电路仿真"
+  default_prompt: "请用 $analog-ic 从共源级的直流工作点出发，带我推导小信号增益。"

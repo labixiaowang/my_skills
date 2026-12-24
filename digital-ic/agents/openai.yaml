@@ -1,0 +1,4 @@
+interface:
+  display_name: "Digital IC"
+  short_description: "从逐周期波形到流水线和 SRAM，练习 RTL 设计与时序分析"
+  default_prompt: "请用 $digital-ic 用一张逐周期表教我设计一个支持反压的 MAC 流水线。"
