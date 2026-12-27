@@ -1,0 +1,4 @@
+interface:
+  display_name: "RTL Design (SV)"
+  short_description: "可综合 SystemVerilog 编码规范、Lint、CDC 与可扫描性检查"
+  default_prompt: "请用 $rtl-design 审查我的 SystemVerilog 模块是否符合可综合、CDC 与低功耗门控规范。"

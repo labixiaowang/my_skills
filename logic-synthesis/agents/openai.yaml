@@ -1,0 +1,4 @@
+interface:
+  display_name: "Logic Synthesis"
+  short_description: "RTL 到门级网表综合、SDC 校验与 LEC 等价性验证"
+  default_prompt: "请用 $logic-synthesis 编写并检查 Design Compiler / Yosys 综合与 Formality LEC 脚本。"

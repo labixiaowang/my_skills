@@ -1,0 +1,4 @@
+interface:
+  display_name: "Memory IP Design"
+  short_description: "嵌入式 SRAM/寄存器堆选型、冗余修复与 DFT/后端交付"
+  default_prompt: "请用 $memory-ip-design 设计一个支持可综合寄存器堆与 Foundry SRAM 宏切换的包装模块。"

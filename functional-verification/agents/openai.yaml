@@ -1,0 +1,4 @@
+interface:
+  display_name: "Functional Verification"
+  short_description: "功能验证架构、多仿真器回归移植与覆盖率收敛"
+  default_prompt: "请用 $functional-verification 为当前 RTL 模块规划自检测试台与黄金模型对拍方案。"

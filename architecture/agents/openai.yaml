@@ -1,0 +1,4 @@
+interface:
+  display_name: "Chip Architecture"
+  short_description: "微架构探索、PPA 评估、时钟门控功耗预算与架构签核"
+  default_prompt: "请用 $architecture 评估当前数字加速器的微架构瓶颈、时钟门控覆盖率与风险项。"

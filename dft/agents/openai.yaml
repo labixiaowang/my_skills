@@ -1,0 +1,4 @@
+interface:
+  display_name: "Design for Test (DFT)"
+  short_description: "扫描链架构规划、Shift-Left 扫描就绪审计与 ATPG 覆盖率签核"
+  default_prompt: "请用 $dft 审计当前 RTL 是否存在阻塞扫描链与 ATPG 覆盖率的结构隐患。"

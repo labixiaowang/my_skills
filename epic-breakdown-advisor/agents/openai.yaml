@@ -1,0 +1,4 @@
+interface:
+  display_name: "Epic Breakdown"
+  short_description: "将大型复杂模块或里程碑拆分为可独立交付验收的小切片"
+  default_prompt: "请用 $epic-breakdown-advisor 把这个复杂子系统拆分成可逐步实现并独立验证的子任务。"

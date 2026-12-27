@@ -1,0 +1,4 @@
+interface:
+  display_name: "Release Readiness"
+  short_description: "交付/阶段发布前七项门控审查与 Go/Hold 决策评估"
+  default_prompt: "请用 $release-readiness 对当前项目的代码、测试、回退方案与未验证项做交付就绪度检查。"

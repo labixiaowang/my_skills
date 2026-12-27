@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sprint Planning"
+  short_description: "围绕明确目标、真实产能与前置依赖风险制定阶段迭代计划"
+  default_prompt: "请用 $sprint-planning 为当前芯片/研发阶段制定分批交付目标并提前暴露环境依赖风险。"

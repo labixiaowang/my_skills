@@ -1,0 +1,4 @@
+interface:
+  display_name: "Prioritization Advisor"
+  short_description: "选择合适的优先级评估框架对功能特性与技术债排序"
+  default_prompt: "请用 $prioritization-advisor 帮我评估接下来几个架构优化点的投入产出优先级。"

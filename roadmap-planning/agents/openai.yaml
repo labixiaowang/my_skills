@@ -1,0 +1,4 @@
+interface:
+  display_name: "Roadmap Planning"
+  short_description: "跨阶段战略路线图规划、里程碑排序与依赖对齐"
+  default_prompt: "请用 $roadmap-planning 为我的研究课题与芯片项目制定分阶段演进路线图。"

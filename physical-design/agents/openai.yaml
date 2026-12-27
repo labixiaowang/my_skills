@@ -1,0 +1,4 @@
+interface:
+  display_name: "Physical Design (P&R)"
+  short_description: "Floorplan、电源网络、布局、时钟树、绕线到 GDSII 物理实现"
+  default_prompt: "请用 $physical-design 规划从综合/DFT 网表到 Innovus / OpenROAD GDSII 版图的布局布线流程。"
